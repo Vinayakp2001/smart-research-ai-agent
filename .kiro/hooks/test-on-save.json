@@ -1,0 +1,22 @@
+{
+  "name": "Run Tests on Python File Save",
+  "description": "Automatically run relevant tests when Python files are saved",
+  "trigger": {
+    "type": "file_save",
+    "pattern": "**/*.py",
+    "exclude": ["**/__pycache__/**", "**/.*/**"]
+  },
+  "actions": [
+    {
+      "type": "shell_command",
+      "command": "python -m pytest tests/ -v --tb=short",
+      "working_directory": ".",
+      "timeout": 30
+    }
+  ],
+  "enabled": true,
+  "notification": {
+    "on_success": "Tests passed ✅",
+    "on_failure": "Tests failed ❌ Check output for details"
+  }
+}

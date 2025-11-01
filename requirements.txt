@@ -1,0 +1,37 @@
+# Core dependencies
+streamlit>=1.28.0
+python-dotenv>=1.0.0
+
+# LLM Providers
+google-generativeai>=0.3.0
+openai>=1.0.0
+anthropic>=0.7.0
+
+# Web scraping and automation
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+selenium>=4.15.0
+lxml>=4.9.0
+
+# Data processing and visualization
+pandas>=2.0.0
+numpy>=1.24.0
+plotly>=5.17.0
+
+# Search capabilities
+duckduckgo-search>=3.9.0
+
+# Python execution
+jupyter-client>=8.0.0
+ipykernel>=6.25.0
+
+# Utilities
+urllib3>=2.0.0
+python-dateutil>=2.8.0
+
+# Optional dependencies for enhanced features
+# Uncomment if needed:
+# google-api-python-client>=2.100.0  # For Google Custom Search
+# playwright>=1.40.0                 # Alternative to Selenium
+# chromadb>=0.4.0                    # For vector storage
+# langchain>=0.0.300                 # For advanced LLM chains

@@ -1,0 +1,41 @@
+{
+  "mcpServers": {
+    "demo-server": {
+      "command": "python",
+      "args": [
+        "working_mcp_server.py"
+      ],
+      "env": {
+        "FASTMCP_LOG_LEVEL": "ERROR"
+      },
+      "disabled": true,
+      "autoApprove": [
+        "demo_greeting",
+        "demo_calculator"
+      ]
+    },
+    "aws-docs": {
+      "command": "uvx",
+      "args": [
+        "awslabs.aws-documentation-mcp-server@latest"
+      ],
+      "env": {
+        "FASTMCP_LOG_LEVEL": "ERROR"
+      },
+      "disabled": true,
+      "autoApprove": []
+    },
+    "github": {
+      "command": "uvx",
+      "args": [
+        "@modelcontextprotocol/server-github@latest"
+      ],
+      "env": {
+        "FASTMCP_LOG_LEVEL": "ERROR",
+        "GITHUB_TOKEN": "your_github_token_here"
+      },
+      "disabled": true,
+      "autoApprove": []
+    }
+  }
+}

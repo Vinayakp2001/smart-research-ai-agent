@@ -1,0 +1,75 @@
+{
+  "default_provider": "mock",
+  "max_retries": 3,
+  "timeout": 30,
+  "enable_logging": true,
+  "log_level": "INFO",
+  "features": {
+    "openai_patterns": {
+      "enabled": true,
+      "version": "1.0.0",
+      "dependencies": [],
+      "settings": {
+        "enable_structured_responses": true,
+        "enable_conversation_management": true,
+        "enable_performance_tracking": true
+      }
+    },
+    "workflow_engine": {
+      "enabled": true,
+      "version": "1.0.0",
+      "dependencies": [
+        "openai_patterns"
+      ],
+      "settings": {
+        "enable_parallel_execution": true,
+        "max_concurrent_steps": 3,
+        "enable_dependency_analysis": true
+      }
+    },
+    "mcp_integration": {
+      "enabled": false,
+      "version": "1.0.0",
+      "dependencies": [],
+      "settings": {
+        "auto_discover_servers": false,
+        "connection_timeout": 10,
+        "max_retries": 2
+      }
+    },
+    "enhanced_conversations": {
+      "enabled": true,
+      "version": "1.0.0",
+      "dependencies": [
+        "openai_patterns"
+      ],
+      "settings": {
+        "enable_multi_threading": true,
+        "enable_memory_optimization": true,
+        "max_conversation_history": 1000
+      }
+    },
+    "browser_automation": {
+      "enabled": true,
+      "version": "1.0.0",
+      "dependencies": [],
+      "settings": {
+        "headless": true,
+        "timeout": 30,
+        "max_concurrent_browsers": 2
+      }
+    },
+    "advanced_analytics": {
+      "enabled": true,
+      "version": "1.0.0",
+      "dependencies": [
+        "openai_patterns"
+      ],
+      "settings": {
+        "enable_performance_metrics": true,
+        "enable_usage_tracking": true,
+        "retention_days": 30
+      }
+    }
+  }
+}

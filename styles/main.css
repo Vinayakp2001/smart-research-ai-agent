@@ -1,0 +1,264 @@
+/* Enhanced LLM Agent - Main Styles */
+
+/* ===== VARIABLES ===== */
+:root {
+    --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --secondary-gradient: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    --success-color: #28a745;
+    --warning-color: #ffc107;
+    --error-color: #dc3545;
+    --info-color: #17a2b8;
+    
+    --bg-primary: #ffffff;
+    --bg-secondary: #f8f9fa;
+    --bg-dark: #343a40;
+    
+    --text-primary: #212529;
+    --text-secondary: #6c757d;
+    --text-light: #ffffff;
+    
+    --border-radius: 12px;
+    --border-radius-sm: 8px;
+    --shadow-sm: 0 2px 4px rgba(0,0,0,0.1);
+    --shadow-md: 0 4px 8px rgba(0,0,0,0.15);
+    --shadow-lg: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+/* ===== MAIN HEADER ===== */
+.main-header {
+    background: var(--primary-gradient);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    color: var(--text-light);
+    text-align: center;
+    margin-bottom: 2rem;
+    box-shadow: var(--shadow-md);
+    position: relative;
+    overflow: hidden;
+}
+
+.main-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="white" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+    pointer-events: none;
+}
+
+.main-header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.main-header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    margin: 0;
+}
+
+/* ===== CARDS ===== */
+.feature-card {
+    background: var(--bg-primary);
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    border-left: 4px solid var(--primary-gradient);
+    margin: 1rem 0;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.feature-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.metric-card {
+    background: var(--bg-primary);
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid #e9ecef;
+}
+
+.metric-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+/* ===== STATUS INDICATORS ===== */
+.status-success { 
+    color: var(--success-color);
+    font-weight: 600;
+}
+
+.status-warning { 
+    color: var(--warning-color);
+    font-weight: 600;
+}
+
+.status-error { 
+    color: var(--error-color);
+    font-weight: 600;
+}
+
+.status-info {
+    color: var(--info-color);
+    font-weight: 600;
+}
+
+/* ===== WORKFLOW CARDS ===== */
+.workflow-card {
+    background: var(--bg-secondary);
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    border: 1px solid #dee2e6;
+    margin: 1rem 0;
+    transition: all 0.3s ease;
+}
+
+.workflow-card:hover {
+    background: var(--bg-primary);
+    box-shadow: var(--shadow-sm);
+}
+
+/* ===== PROGRESS INDICATORS ===== */
+.progress-container {
+    background: #e9ecef;
+    border-radius: 50px;
+    padding: 3px;
+    margin: 1rem 0;
+}
+
+.progress-bar {
+    background: var(--primary-gradient);
+    height: 20px;
+    border-radius: 50px;
+    transition: width 0.3s ease;
+}
+
+/* ===== CHAT INTERFACE ===== */
+.chat-container {
+    max-height: 600px;
+    overflow-y: auto;
+    padding: 1rem;
+    background: var(--bg-secondary);
+    border-radius: var(--border-radius);
+    margin: 1rem 0;
+}
+
+.chat-message {
+    margin: 1rem 0;
+    padding: 1rem;
+    border-radius: var(--border-radius-sm);
+    box-shadow: var(--shadow-sm);
+}
+
+.chat-message.user {
+    background: #e3f2fd;
+    margin-left: 2rem;
+}
+
+.chat-message.assistant {
+    background: var(--bg-primary);
+    margin-right: 2rem;
+}
+
+/* ===== BUTTONS ===== */
+.custom-button {
+    background: var(--primary-gradient);
+    color: var(--text-light);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--border-radius-sm);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: var(--shadow-sm);
+}
+
+.custom-button:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-md);
+}
+
+/* ===== SIDEBAR ENHANCEMENTS ===== */
+.sidebar-section {
+    background: var(--bg-primary);
+    padding: 1rem;
+    border-radius: var(--border-radius-sm);
+    margin: 1rem 0;
+    border: 1px solid #e9ecef;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    text-align: center;
+    color: var(--text-secondary);
+    padding: 2rem 1rem;
+    border-top: 1px solid #e9ecef;
+    margin-top: 3rem;
+}
+
+.footer a {
+    color: var(--info-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+    .main-header h1 {
+        font-size: 2rem;
+    }
+    
+    .main-header p {
+        font-size: 1rem;
+    }
+    
+    .feature-card,
+    .metric-card {
+        padding: 1rem;
+    }
+}
+
+/* ===== DARK MODE SUPPORT ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-primary: #2d3748;
+        --bg-secondary: #4a5568;
+        --text-primary: #f7fafc;
+        --text-secondary: #e2e8f0;
+    }
+}

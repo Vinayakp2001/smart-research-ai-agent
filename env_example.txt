@@ -1,0 +1,12 @@
+# LLM API Keys (choose your preferred provider)
+OPENAI_API_KEY=your_openai_api_key_here
+GOOGLE_API_KEY=your_google_gemini_api_key_here
+ANTHROPIC_API_KEY=your_anthropic_claude_api_key_here
+
+# Web Search API Keys
+GOOGLE_SEARCH_API_KEY=your_google_custom_search_api_key_here
+GOOGLE_SEARCH_ENGINE_ID=your_custom_search_engine_id_here
+SERPER_API_KEY=your_serper_api_key_here
+
+# Optional: Other API keys
+BING_SEARCH_API_KEY=your_bing_search_api_key_here

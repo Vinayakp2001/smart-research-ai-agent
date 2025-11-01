@@ -1,0 +1,163 @@
+/* Theme System for Enhanced LLM Agent */
+
+/* ===== LIGHT THEME (DEFAULT) ===== */
+[data-theme="light"] {
+    --bg-primary: #ffffff;
+    --bg-secondary: #f8f9fa;
+    --bg-tertiary: #e9ecef;
+    
+    --text-primary: #212529;
+    --text-secondary: #6c757d;
+    --text-muted: #adb5bd;
+    
+    --border-color: #dee2e6;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    
+    --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --success-gradient: linear-gradient(135deg, #56ab2f 0%, #a8e6cf 100%);
+    --warning-gradient: linear-gradient(135deg, #f7971e 0%, #ffd200 100%);
+    --error-gradient: linear-gradient(135deg, #ff416c 0%, #ff4b2b 100%);
+}
+
+/* ===== DARK THEME ===== */
+[data-theme="dark"] {
+    --bg-primary: #1a202c;
+    --bg-secondary: #2d3748;
+    --bg-tertiary: #4a5568;
+    
+    --text-primary: #f7fafc;
+    --text-secondary: #e2e8f0;
+    --text-muted: #a0aec0;
+    
+    --border-color: #4a5568;
+    --shadow-color: rgba(0, 0, 0, 0.3);
+    
+    --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --success-gradient: linear-gradient(135deg, #48bb78 0%, #68d391 100%);
+    --warning-gradient: linear-gradient(135deg, #ed8936 0%, #f6ad55 100%);
+    --error-gradient: linear-gradient(135deg, #f56565 0%, #fc8181 100%);
+}
+
+/* ===== CYBERPUNK THEME ===== */
+[data-theme="cyberpunk"] {
+    --bg-primary: #0a0a0a;
+    --bg-secondary: #1a1a2e;
+    --bg-tertiary: #16213e;
+    
+    --text-primary: #00ff9f;
+    --text-secondary: #00d4aa;
+    --text-muted: #0f3460;
+    
+    --border-color: #00ff9f;
+    --shadow-color: rgba(0, 255, 159, 0.3);
+    
+    --primary-gradient: linear-gradient(135deg, #00ff9f 0%, #00cc7a 100%);
+    --success-gradient: linear-gradient(135deg, #00ff9f 0%, #00d4aa 100%);
+    --warning-gradient: linear-gradient(135deg, #ffb347 0%, #ff6b35 100%);
+    --error-gradient: linear-gradient(135deg, #ff073a 0%, #c70039 100%);
+}
+
+/* ===== OCEAN THEME ===== */
+[data-theme="ocean"] {
+    --bg-primary: #f0f8ff;
+    --bg-secondary: #e6f3ff;
+    --bg-tertiary: #cce7ff;
+    
+    --text-primary: #003d5c;
+    --text-secondary: #0066a2;
+    --text-muted: #4d94b8;
+    
+    --border-color: #b3d9ff;
+    --shadow-color: rgba(0, 102, 162, 0.2);
+    
+    --primary-gradient: linear-gradient(135deg, #0066a2 0%, #004d7a 100%);
+    --success-gradient: linear-gradient(135deg, #00a86b 0%, #00c896 100%);
+    --warning-gradient: linear-gradient(135deg, #ff8c42 0%, #ff6b35 100%);
+    --error-gradient: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+}
+
+/* ===== THEME TRANSITIONS ===== */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* ===== THEME-AWARE COMPONENTS ===== */
+.themed-card {
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 8px var(--shadow-color);
+}
+
+.themed-button {
+    background: var(--primary-gradient);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+}
+
+.themed-input {
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+}
+
+.themed-input:focus {
+    border-color: var(--primary-gradient);
+    box-shadow: 0 0 0 2px var(--shadow-color);
+}
+
+/* ===== THEME SELECTOR ===== */
+.theme-selector {
+    display: flex;
+    gap: 0.5rem;
+    padding: 0.5rem;
+    background: var(--bg-secondary);
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+.theme-option {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.theme-option.light {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.theme-option.dark {
+    background: linear-gradient(135deg, #1a202c 0%, #2d3748 100%);
+}
+
+.theme-option.cyberpunk {
+    background: linear-gradient(135deg, #00ff9f 0%, #00cc7a 100%);
+}
+
+.theme-option.ocean {
+    background: linear-gradient(135deg, #0066a2 0%, #004d7a 100%);
+}
+
+.theme-option:hover,
+.theme-option.active {
+    border-color: var(--text-primary);
+    transform: scale(1.1);
+}
+
+/* ===== RESPONSIVE THEME ADJUSTMENTS ===== */
+@media (max-width: 768px) {
+    [data-theme] {
+        --border-radius: 8px;
+        --padding: 1rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+}
