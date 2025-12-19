@@ -87,11 +87,28 @@ temp/
 secrets.json
 config.json
 credentials.json
+.env*
+env_example.txt
 
 # Backup files
 *.bak
 *_backup.py
 *_old.py
+*_working.py
+
+# Test files (should not be in production)
+test_*.py
+*_test.py
+tests/
+
+# Virtual environment
+agent_env/
+venv/
+env/
+
+# IDE and editor files
+.vscode/
+.idea/
 
 # Test files
 test_*.py
