@@ -101,6 +101,17 @@ test_*.py
 *_test.py
 tests/
 
+# Development and backup files
+*_backup.py
+*_working.py
+*_old.py
+*_temp.py
+*_dev.py
+
+# Multiple app versions (keep only main ones)
+app_workflow_*.py
+app_temp_*.py
+
 # Virtual environment
 agent_env/
 venv/
@@ -109,6 +120,7 @@ env/
 # IDE and editor files
 .vscode/
 .idea/
+.kiro/
 
 # Test files
 test_*.py

@@ -1,4 +1,4 @@
-# LLM Agent Project Standards
+# Contributing Guidelines
 
 ## Code Quality Standards
 
@@ -54,3 +54,16 @@
 - Document API changes in docstrings
 - Maintain changelog for releases
 - Include usage examples in documentation
+
+## Getting Started
+
+1. Clone the repository
+2. Create a virtual environment: `python -m venv agent_env`
+3. Activate it: `agent_env\Scripts\activate` (Windows) or `source agent_env/bin/activate` (Linux/Mac)
+4. Install dependencies: `pip install -r requirements.txt`
+5. Copy `.env.example` to `.env` and add your API keys
+6. Run the app: `streamlit run app_enhanced.py`
+
+## Project Structure
+
+Follow the established structure in `PROJECT_STRUCTURE.md` when adding new features.
